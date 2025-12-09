@@ -1,0 +1,117 @@
+/* GLOBAL BG */
+.bg {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* HOME PAGE */
+.container {
+    text-align: center;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.sub {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.categories .btn {
+    display: block;
+    width: 250px;
+    margin: 10px auto;
+    padding: 15px;
+    background: #ffffff20;
+    backdrop-filter: blur(6px);
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.categories .btn:hover {
+    background: #ffffff40;
+    transform: scale(1.05);
+}
+
+/* QUIZ PAGE */
+.quiz-box {
+    width: 500px;
+    background: #ffffff20;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.option {
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #ffffff30;
+    cursor: pointer;
+    transition: 0.3s;
+    color: white;
+}
+
+.option:hover {
+    background: #ffffff50;
+}
+
+.selected {
+    background: #00ffbb !important;
+    color: black !important;
+}
+
+.next-btn {
+    margin-top: 15px;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    background: gold;
+    cursor: pointer;
+}
+
+.next-btn:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+/* RESULT PAGE */
+.result-box {
+    text-align: center;
+    background: #ffffff20;
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(6px);
+}
+
+.result-box .btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 12px 20px;
+    background: #ffffff40;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+}

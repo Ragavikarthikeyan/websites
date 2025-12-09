@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kids Fashion | Category</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <div class="logo">KidsFashion</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="category.html">Categories</a></li>
+
+            <li style="position: relative;">
+                <a href="cart.html" style="font-weight:700;">
+                    🛒 Cart
+                </a>
+                <span id="cart-count"
+                      style="
+                        position:absolute;
+                        top:-8px;
+                        right:-12px;
+                        background:#ff004c;
+                        color:#fff;
+                        padding:3px 7px;
+                        border-radius:50%;
+                        font-size:12px;
+                      ">
+                    0
+                </span>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+
+<div class="container">
+    <h2 id="cat-name"></h2>
+    <div id="product-grid" class="grid"></div>
+</div>
+
+<script src="script.js"></script>
+<script>
+// PRODUCTS BY CATEGORY
+const products = {
+    girls:[
+        {id:10,name:"Red Frock",price:799,img:"redfrock.jpg"},
+        {id:11,name:"Floral Dress",price:699,img:"floral.jpg"}
+    ],
+    boys:[
+        {id:20,name:"Kids Kurta",price:999,img:"kurta.jpg"},
+        {id:21,name:"Casual Tee",price:399,img:"casual.jpg"}
+    ],
+    infants:[
+        {id:30,name:"Baby Romper",price:499,img:"romper.jpg"},
+        {id:31,name:"Soft Jumpsuit",price:599,img:"casual.jpg"}
+    ]
+};
+
+const params = new URLSearchParams(location.search);
+const category = params.get("cat");
+
+document.getElementById("cat-name").innerText =
+    category.charAt(0).toUpperCase() + category.slice(1) + " Collection";
+
+const grid = document.getElementById("product-grid");
+
+products[category].forEach(p=>{
+    grid.innerHTML += `
+        <div class="card">
+            <img src="${p.img}">
+            <h3>${p.name}</h3>
+            <p class="price">₹${p.price}</p>
+            <button onclick="addToCart(${p.id},'${p.name}',${p.price},'${p.img}')">Add To Cart</button>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>

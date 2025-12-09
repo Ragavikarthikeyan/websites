@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quiz Result</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+    <div class="result-box">
+        <h1>Your Result</h1>
+        <p id="finalScore"></p>
+        <a href="index.html" class="btn">Back to Home</a>
+    </div>
+
+<script>
+    const score = localStorage.getItem("quizScore") || 0;
+    document.getElementById("finalScore").innerText = "Your Score: " + score;
+</script>
+</body>
+</html>
